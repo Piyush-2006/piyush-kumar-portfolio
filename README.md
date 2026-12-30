@@ -14,7 +14,7 @@ npm run dev
 Vite will print a local link, normally `http://localhost:5173`. Open it in your browser.
 
 ## 🌐 Live Portfolio
-👉 **[Visit Live Site](https://YOUR-VERCEL-LINK.vercel.app)**
+👉 **[Visit Live Site](https://piyush-kumar-portfolio-pi.vercel.app/)**
 
 ### Going live
 
